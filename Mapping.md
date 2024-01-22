@@ -30,3 +30,21 @@ All these types come with an overload that allows the developer to provide a dif
 ```csharp
 mapperContent.MapComponent<HeaderComponent>(myHeaderContent);
 ```
+
+## Links
+
+### Map definitions
+
+ - LinkMapDefinition<TSource> will map the source type into a `ILink?`
+
+This type come with an overload that allows the developer to provide a different output type that inherits from `ILink`.
+
+### Extension methods
+
+Methods for both `UmbracoMapper` and `MapperContext` will handle various scenarios like;
+
+ - Map a `BlockListModel` to a collection of `ILink` via MapLinks
+ - Map a `IPublishedElement` to a `ILink` via MapLink
+ - Map the first item in a `BlockListModel` to a `ILink` via MapLink
+
+All these types come with an overload that allows the developer to provide a different output type that inherits from `ILink`. This works in tandem with the map definition overload.
