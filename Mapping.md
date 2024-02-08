@@ -31,6 +31,24 @@ All these types come with an overload that allows the developer to provide a dif
 mapperContent.MapComponent<HeaderComponent>(myHeaderContent);
 ```
 
+## Elements
+
+### Map definitions
+
+ - ElementMapDefinition<TSource> will map the source type into a `IElement?`
+
+This type come with an overload that allows the developer to provide a different output type that inherits from `IElement`.
+
+### Extension methods
+
+Methods for both `UmbracoMapper` and `MapperContext` will handle various scenarios like;
+
+ - Map a `BlockListModel` to a collection of `IElement` via MapElements
+ - Map a `IPublishedElement` to a `IElement` via MapElement
+ - Map the first item in a `BlockListModel` to a `IElement` via MapElement
+
+All these types come with an overload that allows the developer to provide a different output type that inherits from `IElement`. This works in tandem with the map definition overload.
+
 ## Links
 
 ### Map definitions
@@ -48,3 +66,39 @@ Methods for both `UmbracoMapper` and `MapperContext` will handle various scenari
  - Map the first item in a `BlockListModel` to a `ILink` via MapLink
 
 All these types come with an overload that allows the developer to provide a different output type that inherits from `ILink`. This works in tandem with the map definition overload.
+
+## Images
+
+### Map definitions
+
+ - ImageMapDefinition<TSource> will map the source type into a `IImage?`
+
+This type come with an overload that allows the developer to provide a different output type that inherits from `IImage`.
+
+### Extension methods
+
+Methods for both `UmbracoMapper` and `MapperContext` will handle various scenarios like;
+
+ - Map a `BlockListModel` to a collection of `IImage` via MapImages
+ - Map a `IPublishedImage` to a `IImage` via MapImage
+ - Map the first item in a `BlockListModel` to a `IImage` via MapImage
+
+All these types come with an overload that allows the developer to provide a different output type that inherits from `IImage`. This works in tandem with the map definition overload.
+
+## Modals
+
+### Map definitions
+
+ - ModalMapDefinition<TSource> will map the source type into a `IModal?`
+
+This type come with an overload that allows the developer to provide a different output type that inherits from `IModal`.
+
+### Extension methods
+
+Methods for both `UmbracoMapper` and `MapperContext` will handle various scenarios like;
+
+ - Map a `BlockListModel` to a collection of `IModal` via MapModals
+ - Map a `IPublishedModal` to a `IModal` via MapModal
+ - Map the first item in a `BlockListModel` to a `IModal` via MapModal
+
+All these types come with an overload that allows the developer to provide a different output type that inherits from `IModal`. This works in tandem with the map definition overload.
