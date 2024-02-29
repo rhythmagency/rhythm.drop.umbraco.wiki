@@ -32,23 +32,24 @@ All these types come with an overload that allows the developer to provide a dif
 mapperContent.MapComponent<HeaderComponent>(myHeaderContent);
 ```
 
-## Elements
+## Subcomponents
 
 ### Map definitions
 
- - ElementMapDefinition<TSource> will map the source type into a `IElement?`
+ - SubcomponentMapDefinition<TSource> will map the source type into a `ISubcomponent?`
+ - BlockItemSubcomponentMapDefinition<TSource> will map a `BlockGridItem<TSource>` or `BlockListItem<TSource>` to a `ISubcomponent?`
 
-This type come with an overload that allows the developer to provide a different output type that inherits from `IElement`.
+This type come with an overload that allows the developer to provide a different output type that inherits from `ISubcomponent`.
 
 ### Extension methods
 
 Methods for both `UmbracoMapper` and `MapperContext` will handle various scenarios like;
 
- - Map a `BlockListModel` to a collection of `IElement` via MapElements
- - Map a `IPublishedElement` to a `IElement` via MapElement
- - Map the first item in a `BlockListModel` to a `IElement` via MapElement
+ - Map a `BlockListModel` to a collection of `ISubcomponent` via MapSubcomponents
+ - Map a `IPublishedElement` to a `ISubcomponent` via MapSubcomponent
+ - Map the first item in a `BlockListModel` to a `ISubcomponent` via MapSubcomponent
 
-All these types come with an overload that allows the developer to provide a different output type that inherits from `IElement`. This works in tandem with the map definition overload.
+All these types come with an overload that allows the developer to provide a different output type that inherits from `ISubcomponent`. This works in tandem with the map definition overload.
 
 ## Links
 
