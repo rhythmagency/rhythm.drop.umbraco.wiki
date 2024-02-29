@@ -9,9 +9,9 @@ Currently this is supported for;
 
 ### Map definitions
 
- - ComponentCollectionMapDefinition<TSource> will map the source type into a `IComponent[]`
- - ComponentMapDefinition<TSource> will map the source type into a `IComponent?`
- - BlockItemComponentMapDefinition<TSource> will map a `BlockGridItem<TSource>` or `BlockListItem<TSource>` to a `IComponent?`
+ - `ComponentCollectionMapDefinition<TSource>` will map the source type into a `IComponent[]`
+ - `ComponentMapDefinition<TSource>` will map the source type into a `IComponent?`
+ - `BlockItemComponentMapDefinition<TSource>` will map a `BlockGridItem<TSource>` or `BlockListItem<TSource>` to a `IComponent?`
 
 Both types come with an overload that allows the developer to provide a different output type that inherits from `IComponent`. For example if you have a `WidgetComponent` or `HeaderComponent` specific to your web app. This could be used here to ensure the output type is a specific one instead of the generic `IComponent`.
 
@@ -36,8 +36,8 @@ mapperContent.MapComponent<HeaderComponent>(myHeaderContent);
 
 ### Map definitions
 
- - SubcomponentMapDefinition<TSource> will map the source type into a `ISubcomponent?`
- - BlockItemSubcomponentMapDefinition<TSource> will map a `BlockGridItem<TSource>` or `BlockListItem<TSource>` to a `ISubcomponent?`
+ - `SubcomponentMapDefinition<TSource>` will map the source type into a `ISubcomponent?`
+ - `BlockItemSubcomponentMapDefinition<TSource>` will map a `BlockGridItem<TSource>` or `BlockListItem<TSource>` to a `ISubcomponent?`
 
 This type come with an overload that allows the developer to provide a different output type that inherits from `ISubcomponent`.
 
@@ -55,8 +55,8 @@ All these types come with an overload that allows the developer to provide a dif
 
 ### Map definitions
 
- - LinkMapDefinition<TSource> will map the source type into a `ILink?`
- - BlockItemLinkMapDefinition<TSource> will map a `BlockGridItem<TSource>` or `BlockListItem<TSource>` to a `ILink?`
+ - `LinkMapDefinition<TSource>` will map the source type into a `ILink?`
+ - `BlockItemLinkMapDefinition<TSource>` will map a `BlockGridItem<TSource>` or `BlockListItem<TSource>` to a `ILink?`
 
 This type come with an overload that allows the developer to provide a different output type that inherits from `ILink`.
 
@@ -74,8 +74,8 @@ All these types come with an overload that allows the developer to provide a dif
 
 ### Map definitions
 
- - ImageMapDefinition<TSource> will map the source type into a `IImage?`
- - BlockItemImageMapDefinition<TSource> will map a `BlockGridItem<TSource>` or `BlockListItem<TSource>` to a `IImage?`
+ - `ImageMapDefinition<TSource>` will map the source type into a `IImage?`
+ - `BlockItemImageMapDefinition<TSource>` will map a `BlockGridItem<TSource>` or `BlockListItem<TSource>` to a `IImage?`
 
 This type come with an overload that allows the developer to provide a different output type that inherits from `IImage`.
 
@@ -93,8 +93,8 @@ All these types come with an overload that allows the developer to provide a dif
 
 ### Map definitions
 
- - ModalMapDefinition<TSource> will map the source type into a `IModal?`
- - BlockItemModalMapDefinition<TSource> will map a `BlockGridItem<TSource>` or `BlockListItem<TSource>` to a `IModal?`
+ - `ModalMapDefinition<TSource>` will map the source type into a `IModal?`
+ - `BlockItemModalMapDefinition<TSource>` will map a `BlockGridItem<TSource>` or `BlockListItem<TSource>` to a `IModal?`
 
 This type come with an overload that allows the developer to provide a different output type that inherits from `IModal`.
 
