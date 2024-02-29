@@ -32,24 +32,24 @@ All these types come with an overload that allows the developer to provide a dif
 mapperContent.MapComponent<HeaderComponent>(myHeaderContent);
 ```
 
-## Subcomponents
+## Images
 
 ### Map definitions
 
- - `SubcomponentMapDefinition<TSource>` will map the source type into a `ISubcomponent?`
- - `BlockItemSubcomponentMapDefinition<TSource>` will map a `BlockGridItem<TSource>` or `BlockListItem<TSource>` to a `ISubcomponent?`
+ - `ImageMapDefinition<TSource>` will map the source type into a `IImage?`
+ - `BlockItemImageMapDefinition<TSource>` will map a `BlockGridItem<TSource>` or `BlockListItem<TSource>` to a `IImage?`
 
-This type come with an overload that allows the developer to provide a different output type that inherits from `ISubcomponent`.
+This type come with an overload that allows the developer to provide a different output type that inherits from `IImage`.
 
 ### Extension methods
 
 Methods for both `UmbracoMapper` and `MapperContext` will handle various scenarios like;
 
- - Map a `BlockListModel` to a collection of `ISubcomponent` via MapSubcomponents
- - Map a `IPublishedElement` to a `ISubcomponent` via MapSubcomponent
- - Map the first item in a `BlockListModel` to a `ISubcomponent` via MapSubcomponent
+ - Map a `BlockListModel` to a collection of `IImage` via MapImages
+ - Map a `IPublishedImage` to a `IImage` via MapImage
+ - Map the first item in a `BlockListModel` to a `IImage` via MapImage
 
-All these types come with an overload that allows the developer to provide a different output type that inherits from `ISubcomponent`. This works in tandem with the map definition overload.
+All these types come with an overload that allows the developer to provide a different output type that inherits from `IImage`. This works in tandem with the map definition overload.
 
 ## Links
 
@@ -70,25 +70,6 @@ Methods for both `UmbracoMapper` and `MapperContext` will handle various scenari
 
 All these types come with an overload that allows the developer to provide a different output type that inherits from `ILink`. This works in tandem with the map definition overload.
 
-## Images
-
-### Map definitions
-
- - `ImageMapDefinition<TSource>` will map the source type into a `IImage?`
- - `BlockItemImageMapDefinition<TSource>` will map a `BlockGridItem<TSource>` or `BlockListItem<TSource>` to a `IImage?`
-
-This type come with an overload that allows the developer to provide a different output type that inherits from `IImage`.
-
-### Extension methods
-
-Methods for both `UmbracoMapper` and `MapperContext` will handle various scenarios like;
-
- - Map a `BlockListModel` to a collection of `IImage` via MapImages
- - Map a `IPublishedImage` to a `IImage` via MapImage
- - Map the first item in a `BlockListModel` to a `IImage` via MapImage
-
-All these types come with an overload that allows the developer to provide a different output type that inherits from `IImage`. This works in tandem with the map definition overload.
-
 ## Modals
 
 ### Map definitions
@@ -107,3 +88,22 @@ Methods for both `UmbracoMapper` and `MapperContext` will handle various scenari
  - Map the first item in a `BlockListModel` to a `IModal` via MapModal
 
 All these types come with an overload that allows the developer to provide a different output type that inherits from `IModal`. This works in tandem with the map definition overload.
+
+## Subcomponents
+
+### Map definitions
+
+ - `SubcomponentMapDefinition<TSource>` will map the source type into a `ISubcomponent?`
+ - `BlockItemSubcomponentMapDefinition<TSource>` will map a `BlockGridItem<TSource>` or `BlockListItem<TSource>` to a `ISubcomponent?`
+
+This type come with an overload that allows the developer to provide a different output type that inherits from `ISubcomponent`.
+
+### Extension methods
+
+Methods for both `UmbracoMapper` and `MapperContext` will handle various scenarios like;
+
+ - Map a `BlockListModel` to a collection of `ISubcomponent` via MapSubcomponents
+ - Map a `IPublishedElement` to a `ISubcomponent` via MapSubcomponent
+ - Map the first item in a `BlockListModel` to a `ISubcomponent` via MapSubcomponent
+
+All these types come with an overload that allows the developer to provide a different output type that inherits from `ISubcomponent`. This works in tandem with the map definition overload.
